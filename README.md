@@ -80,7 +80,7 @@ physigs/
 
 ---
 
-## Getting Started
+## ✅ Getting Started
 
 ### Prerequisites
 - Google Colab with GPU (T4 or better)
