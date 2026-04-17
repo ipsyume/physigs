@@ -5,7 +5,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 PhysiGS extends baseline 3D Gaussian Splatting (3DGS) with a full **physically-based rendering (PBR)** pipeline that decomposes a scene into intrinsic material properties — albedo, roughness, and surface normals — alongside a learnable environment map. This enables **real-time relighting without any retraining**.
 
@@ -18,17 +18,17 @@ The project is implemented across two phases:
 
 ---
 
-## ✨ Key Results
+## Key Results
 
-- 📈 **+5.33 dB PSNR improvement** over baseline (20.00 → 25.33 dB)
-- ⚡ **173.1 FPS** real-time PBR rendering (target: >60 FPS)
-- 💡 **Zero-retraining relighting** — swap environment maps instantly
-- 📦 Compact representation with only **8,811 Gaussians**
-- 🗺️ Learnable **256×512 environment map**
+- **+5.33 dB PSNR improvement** over baseline (20.00 → 25.33 dB)
+- **173.1 FPS** real-time PBR rendering (target: >60 FPS)
+- **Zero-retraining relighting** — swap environment maps instantly
+- Compact representation with only **8,811 Gaussians**
+- Learnable **256×512 environment map**
 
 ---
 
-## 🖼️ Results
+## Results
 
 ### Material Decomposition
 Albedo, roughness, and surface normals extracted from a real COLMAP scene (Pikachu toy).
@@ -80,7 +80,7 @@ physigs/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Google Colab with GPU (T4 or better)
@@ -107,7 +107,7 @@ Run the notebooks **in order**:
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 All hyperparameters are in `configs/default.yaml`. Key Phase 3 settings:
 
@@ -127,7 +127,7 @@ inverse:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **Scene**: Pikachu toy (real-world capture)
 - **Pipeline**: COLMAP → sparse reconstruction → camera poses
@@ -137,7 +137,7 @@ inverse:
 
 ---
 
-## 🧠 Method Summary
+## Method Summary
 
 ### Phase 2 — Baseline 3DGS
 Standard 3D Gaussian Splatting using spherical harmonics (SH) for appearance. Lighting is **baked** into the SH coefficients — cannot relight.
@@ -152,7 +152,7 @@ A learnable **HDR environment map** models scene illumination. At render time, a
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 | Package | Version | Purpose |
 |---------|---------|---------|
@@ -165,7 +165,7 @@ A learnable **HDR environment map** models scene illumination. At render time, a
 
 ---
 
-## 📝 Notes
+## Notes
 
 - Checkpoints (`ckpts/`) and raw data (`data/`) are excluded from this repo due to size
 - The PSNR metric must use `data_range=1.0` for images in [0,1] range
@@ -173,6 +173,6 @@ A learnable **HDR environment map** models scene illumination. At render time, a
 
 ---
 
-## 📄 License
+## License
 
 This project is for academic purposes only.
