@@ -1,0 +1,37 @@
+# PhysiGS — Requirements
+# Install with: pip install -r requirements.txt
+# Note: gsplat must be installed separately (see below)
+
+# ── Core Deep Learning ─────────────────────────────────────────────────────────
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ── Gaussian Splatting Rasterizer ──────────────────────────────────────────────
+# Install separately due to CUDA compilation:
+# pip install gsplat==1.5.3
+gsplat==1.5.3
+
+# ── Config Management ──────────────────────────────────────────────────────────
+omegaconf>=2.3.0
+
+# ── Image & Vision ─────────────────────────────────────────────────────────────
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# ── Metrics & Losses ───────────────────────────────────────────────────────────
+torchmetrics>=1.0.0
+lpips>=0.1.4
+
+# ── Numerical & Utilities ──────────────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.10.0
+tqdm>=4.65.0
+
+# ── Visualisation ──────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+
+# ── Notebook Support ───────────────────────────────────────────────────────────
+ipykernel>=6.0.0
+ipywidgets>=8.0.0

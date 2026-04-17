@@ -1,0 +1,47 @@
+dataset:
+  type: real
+  scene: pikachu
+  path: /content/drive/MyDrive/physigs/data/pikachu
+  white_background: false
+  resolution: 800
+gaussian:
+  num_init_points: 100000
+  sh_degree: 3
+  densify_interval: 200
+  densify_until: 25000
+  densify_grad_threshold: 0.0001
+  opacity_reset_interval: 3000
+  prune_opacity_threshold: 0.005
+training:
+  iterations: 30000
+  lr_xyz: 0.0016
+  lr_feature: 0.01
+  lr_opacity: 0.05
+  lr_scaling: 0.005
+  lr_rotation: 0.001
+  lambda_dssim: 0.3
+  log_interval: 500
+  eval_interval: 2000
+  save_interval: 5000
+inverse:
+  lr_albedo: 0.001
+  lr_roughness: 0.0005
+  lr_normals: 0.0005
+  lr_env_light: 0.001
+  lambda_normal: 0.05
+  lambda_smooth: 0.01
+  finetune_iters: 10000
+  env_map_res: 256
+  num_light_samples: 64
+evaluation:
+  psnr_target: 28.0
+  ssim_target: 0.85
+  fps_target: 60
+training_phase3:
+  iterations: 10000
+  lr_albedo: 0.001
+  lr_roughness: 0.0005
+  lr_normals: 0.0005
+  lr_env_map: 0.001
+  lambda_normal: 0.05
+  metallic: 0.0
